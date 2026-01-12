@@ -1,0 +1,24 @@
+{
+  "name": "node-api-server",
+  "version": "1.0.0",
+  "description": "A simple backend API built using Node.js",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kgayathri4/nodejs-project-management.git"
+  },
+  "keywords": [
+    "nodejs",
+    "backend",
+    "api"
+  ],
+  "author": "Gayathri Sowmya",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kgayathri4/nodejs-project-management/issues"
+  },
+  "homepage": "https://github.com/kgayathri4/nodejs-project-management#readme"
+}
